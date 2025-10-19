@@ -1,0 +1,13 @@
+Part,Description,Quantity,Manufacturer,Part Number,Datasheet,Price (EGP),Total Price (EGP)
+ATmega328P,"Arduino Uno Rev3",1,atmel/Microship,"ATMEGA32P",https://www.alldatasheet.com/datasheet-pdf/view/241077/ATMEL/ATMEGA328P.html,220,220
+LED,"Red LED, 5mm",1,Generic,NA,NA,1,1
+Resistor,"220 Ohm, 0.25W",2,Generic,NA,NA,2.5,5
+Switch,"Tactile Push Button Switch",1,Bochen,TS-6612,https://www.alldatasheet.com/view_datasheet.jsp?sField=1&Searchword=6612&list=1345,2.00,2.00
+Crystal,16 MHz HC-49 crystal,1,Generic,16.000MHZ,NA,17.00,17.00
+Ceramic caps,22 pF ceramic capacitors,2,Generic,0805,NA,3,6
+Decoupling caps,0.1 uF ceramic caps,2,Generic,0805,NA,0.50,1.00
+Reset capacitor,0.1 uF reset capacitor for auto-reset if using USB-UART,1,Generic,0805,NA,4,4
+USB UART,CH340G USB-to-UART module,1,Generic,CH340G Module,https://wch.cn,80.00,80.00
+Headers,PCB male headers,1 set,Generic,2x5 or 1x6,NA,0.75,0.75
+Regulator 5V,AMS1117-5.0,1,Generic,AMS1117-5.0,https://datasheet.lcsc.com/lcsc/2007121650_AMS-AMS1117-5_01.pdf,5.00,5.00
+Total,,,,,,,341.75

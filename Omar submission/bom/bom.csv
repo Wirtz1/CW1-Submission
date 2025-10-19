@@ -1,0 +1,9 @@
+Part,Description,Quantity,Manufacturer,Part Number,Datasheet,Price (EGP),Total Price (EGP)
+Arduino Uno,"Arduino Uno Rev3",1,Arduino,"A000066",https://store.arduino.cc/usa/documents/Arduino_Uno_Rev3_schematics.pdf,500,500
+LED,"Red LED, 5mm",1,Generic,NA,NA,1,1
+Resistor,"220 Ohm, 0.25W",2,Generic,NA,NA,2.5,5
+Switch,"Tactile Push Button Switch",1,Bochen,TS‑6612,https://www.alldatasheet.com/view_datasheet.jsp?sField=1&Searchword=6612&list=1345,2.00,2.00
+Jumper Wires,"Male-to-Female",Several,Generic,NA,NA,30,60
+Breadboard,Mini Breadboard,170 Point,SparkFun Electronics,PRT-12043,N/A,33.00,33.00
+Arduino cable,33cm arduino cable,1,Cablexpert,CCP‑USB2‑AM5P‑6,https://gmb.nl/egmb/ProductSheet.aspx?id=4201&lang=5,50.00,50.00 
+total,,,,,,,651
